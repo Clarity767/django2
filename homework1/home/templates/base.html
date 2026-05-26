@@ -1,0 +1,67 @@
+{% load static %}
+
+
+
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>
+        {% block title %}
+        Tech Store
+        {% endblock %}
+    </title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-row">
+
+            <div class="logo">
+                <a href="/">TECHSTORE</a>
+            </div>
+
+            <nav class="nav">
+                <a href="/">Головна</a>
+                <a href="/catalog/">Каталог</a>
+                <a href="/about/">Про магазин</a>
+                <a href="/contacts/">Контакти</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-row">
+
+            <div class="footer-info">
+                <h3>TECHSTORE</h3>
+                <p>Магазин сучасної техніки та гаджетів.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="/">Головна</a>
+                <a href="/catalog/">Каталог</a>
+                <a href="/about/">Про магазин</a>
+                <a href="/contacts/">Контакти</a>
+            </div>
+
+        </div>
+
+        <p class="copy">
+            © 2026 TECHSTORE
+        </p>
+    </footer>
+
+</body>
+</html>
